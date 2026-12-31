@@ -46,13 +46,13 @@ The dataset contains 20 student records with the following columns:
 ## Visualizations
 
 ### Study Hours vs Exam Score
-![Study Hours vs Exam Score](charts/study_hours_vs_score.png)
+![Study Hours vs Exam Score](charts/study_hours_vs_eam_score.png)
 
 ### Exam Score Distribution
-![Exam Score Distribution](charts/exam_score_distribution.png)
+![Exam Score Distribution](charts/distribution_of_exanm_score.png)
 
 ### Gender-wise Exam Scores
-![Gender-wise Exam Scores](charts/gender_wise_scores.png)
+![Gender-wise Exam Scores](charts/gender_vs_exam_scores.png)
 
 ## Conclusion
 The analysis shows strong positive relationships between study hours, attendance, previous scores, and current exam scores in this sample dataset.
